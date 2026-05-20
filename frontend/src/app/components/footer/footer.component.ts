@@ -10,7 +10,7 @@ import { RouterLink } from '@angular/router';
       <div class="footer-inner">
         <div class="footer-grid">
           <div class="footer-brand">
-            <span class="footer-logo">[Portfolio]</span>
+            <span class="footer-logo">[Akkyy]</span>
             <p class="footer-tagline">Building digital experiences<br/>that matter.</p>
           </div>
           <div class="footer-links">
@@ -23,9 +23,9 @@ import { RouterLink } from '@angular/router';
           <div class="footer-links">
             <h4>Connect</h4>
             <a routerLink="/contact">Contact Me</a>
-            <a href="#" target="_blank">LinkedIn</a>
-            <a href="#" target="_blank">GitHub</a>
-            <a href="#" target="_blank">Twitter</a>
+            <a href="https://www.linkedin.com/in/akkyyakhilesh/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/akkyyakhilesh" target="_blank">GitHub</a>
+            <a href="https://x.com/AkkyyAkhilesh" target="_blank">Twitter / X</a>
           </div>
         </div>
         <div class="footer-bottom">

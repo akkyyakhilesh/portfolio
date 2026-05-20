@@ -67,7 +67,7 @@ import { ContactService } from '../../services/api.service';
             <div class="info-card">
               <div class="info-icon">📧</div>
               <h4>Email</h4>
-              <p>hello&#64;yourdomain.com</p>
+              <p>akkyyakhilesh&#64;gmail.com</p>
             </div>
             <div class="info-card">
               <div class="info-icon">📍</div>
@@ -83,9 +83,9 @@ import { ContactService } from '../../services/api.service';
             <div class="social-links">
               <h4>Connect</h4>
               <div class="social-row">
-                <a href="#" target="_blank" class="social-chip">GitHub</a>
-                <a href="#" target="_blank" class="social-chip">LinkedIn</a>
-                <a href="#" target="_blank" class="social-chip">Twitter</a>
+                <a href="https://github.com/akkyyakhilesh" target="_blank" class="social-chip">GitHub</a>
+                <a href="https://www.linkedin.com/in/akkyyakhilesh/" target="_blank" class="social-chip">LinkedIn</a>
+                <a href="https://x.com/AkkyyAkhilesh" target="_blank" class="social-chip">Twitter / X</a>
               </div>
             </div>
           </div>
